@@ -599,23 +599,26 @@ body{
 }
 
 .error-404 a {
-    display: inline-block;
-    padding: 16px 36px;
-    background-color: rgb(10, 10, 128);
-    color: #ffffff;            
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 16px;
+   display: inline-block;
+  background-color: #ffffff; 
+  color: rgb(10, 10, 128);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px 28px;
+  border-radius: 8px;
+  margin-top: 10px;
 }
 
 .error-404 a:hover {
-    background-color: #1d4ed8;
+    background-color: #e0e0e0;
 }
 
 .error-404 img {
-    display: block;
-    width: 330px;
-    margin: 0 auto 22px auto;
+   display: block;
+  margin: 25px auto;
+  max-width: 320px;
+  width: 100%;
+  border-radius: 12px;
 }
 
 
@@ -854,7 +857,7 @@ li {
     background-color: #ffffff;
     color: rgb(10, 10, 128);
     border: none;
-    border-radius: 10px;
+    border-radius: 20px;
     font-family: inherit;
     font-size: 18px;
     font-weight: bold;
