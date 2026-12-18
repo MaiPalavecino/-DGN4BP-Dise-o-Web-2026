@@ -5,8 +5,12 @@ html {
 
 
 nav{
-    background-color: aliceblue;
-    color: black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: transparent;
+    z-index: 1000;
 }
 
 nav a {
