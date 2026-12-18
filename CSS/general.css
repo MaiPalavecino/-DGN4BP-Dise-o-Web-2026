@@ -883,21 +883,24 @@ li {
     color: #ffffff;
 }
 
+
+
+
 /* CONFIRMACIÓN */
 
-.fondo-negro {
-    background-color: #000000;
-    color: #ffffff;
-}
 
 .caja-confirmacion {
-    width: 85%;
+    width: 650px;
     margin: 110px auto;
+    padding: 50px 40px;
+    background-color: rgb(10, 10, 128);
+    color: #ffffff;
+    border-radius: 20px;
     text-align: center;
 }
 
 .caja-confirmacion h1 {
-    font-size: 105px;
+    font-size: 80px;
     line-height: 1.05;
     margin-bottom: 30px;
 }
@@ -909,13 +912,15 @@ li {
     margin-bottom: 45px;
 }
 
-/* Botón Volver (azul en Confirmación) */
+/* Botón Volver - CONFIRMACIÓN */
+
+
 .boton-volver {
     display: inline-block;
     padding: 16px 44px;
-    background-color: rgb(10, 10, 128);
-    color: #ffffff;
-    border-radius: 12px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(10, 10, 128);
+    border-radius: 20px;
     font-family: inherit;
     font-size: 20px;
     font-weight: bold;
