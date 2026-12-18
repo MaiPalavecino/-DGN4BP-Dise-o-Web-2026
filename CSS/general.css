@@ -31,10 +31,14 @@ nav a:hover {
     color: #ffffff;
     }
 
+
+
 .titulo-coraline {
-    text-align: center;
-    font-size: 70px;
-    margin: 20px 0;
+    position: absolute;
+    top: 40%;
+    left: 8%;
+    color: white;
+    text-align: left;
 }
 
 body{
