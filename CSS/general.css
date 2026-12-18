@@ -48,15 +48,15 @@ nav a:hover {
 
 .titulo-principal {
   display: block;
-  font-size: 112px; 
+  font-size: 135px; 
   font-weight: bold;
   letter-spacing: 2px;
 }
 
 .subtitulo {
   display: block;
-  font-size: 34px; 
-  letter-spacing: 3px; 
+  font-size: 38px; 
+  letter-spacing: 6px; 
   margin-top: 8px;
 }
 
