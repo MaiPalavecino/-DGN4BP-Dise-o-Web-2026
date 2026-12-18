@@ -32,13 +32,15 @@ nav a:hover {
     }
 
 
-
 .titulo-coraline {
     position: absolute;
-    top: 40%;
-    left: 8%;
+    top: 35%;
+    left: 6%;
     color: white;
     text-align: left;
+    font-family: 'Mystery Quest'
+    font-size: 70px;
+    line-height: 1.1;
 }
 
 body{
