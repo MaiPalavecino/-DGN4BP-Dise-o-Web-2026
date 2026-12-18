@@ -585,7 +585,7 @@ main.pagina-error {
 
 
 .error-404 h1 {
-    font-size: 115px;
+    font-size: 80px;
     font-weight: bold;
     line-height: 100%;
     color: #ffffff;
@@ -594,7 +594,7 @@ main.pagina-error {
 }
 
 .error-404 h2 {
-    font-size: 32px;
+    font-size: 30px;
     color: #ffffff;
     margin-top: 0;
     margin-bottom: 16px;
@@ -890,26 +890,29 @@ li {
 
 
 .caja-confirmacion {
-    width: 650px;
+    width: 90%;
+    max-width: 750px;
     margin: 110px auto;
-    padding: 50px 40px;
+    padding: 35px 40px 50px 40px;
     background-color: rgb(10, 10, 128);
     color: #ffffff;
     border-radius: 20px;
     text-align: center;
+    box-sizing: border-box;
 }
 
 .caja-confirmacion h1 {
     font-size: 80px;
-    line-height: 1.05;
-    margin-bottom: 30px;
+    line-height: 100%;;
+    margin-top: 0;
+    margin-bottom: 16px;
 }
 
 .caja-confirmacion p {
-    font-family: inherit;
-    font-size: 22px;
-    line-height: 1.6;
-    margin-bottom: 45px;
+    font-family: 'Special Elite';
+    font-size: 20px;
+    line-height: 145%; 
+    margin: 0 auto 22px auto;
 }
 
 /* Botón Volver - CONFIRMACIÓN */
@@ -917,12 +920,13 @@ li {
 
 .boton-volver {
     display: inline-block;
-    padding: 16px 44px;
+    padding: 12px 28px;
     background-color: rgb(255, 255, 255);
     color: rgb(10, 10, 128);
     border-radius: 20px;
+    margin-top: 10px;
     font-family: inherit;
-    font-size: 20px;
+    font-size: 16px;
     font-weight: bold;
     text-decoration: none;
     transition: background-color 0.3s ease, color 0.3s ease;
