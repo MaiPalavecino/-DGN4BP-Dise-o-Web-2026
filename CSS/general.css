@@ -40,7 +40,24 @@ nav a:hover {
     text-align: left;
     font-family: 'Mystery Quest';
     font-size: 70px;
-    line-height: 1.1;
+    line-height: 1;
+    display: inline-block; 
+    line-height: 1;
+    color: #ffffff;
+}
+
+.titulo-principal {
+  display: block;
+  font-size: 112px; 
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.subtitulo {
+  display: block;
+  font-size: 34px; 
+  letter-spacing: 3px; 
+  margin-top: 8px;
 }
 
 body{
