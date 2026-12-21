@@ -1400,7 +1400,7 @@ li {
     display: inline-block;
     padding: 12px 28px;
     background-color: rgb(255, 255, 255);
-    color: rgb(10, 10, 128);
+    color: #0a0a80;
     border-radius: 20px;
     margin-top: 10px;
     font-family: inherit;
@@ -1440,4 +1440,107 @@ footer {
 
 .icono-red:hover {
     transform: scale(1.15);
+}
+
+
+/* Responsive */
+
+html, body {
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}  
+
+.telefono,
+.oculto {
+  display: none;
+}
+
+.menu-desplegable {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: rgb(10, 10, 128);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 60px 25px 25px 25px;
+  gap: 14px;
+  z-index: 9998;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+  max-height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  opacity: 1;
+  transition: max-height 0.4s ease, padding 0.4s ease, opacity 0.3s ease;
+  }
+
+
+.menu-desplegable.oculto {
+ display: flex;
+  max-height: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  opacity: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+
+.menu-desplegable a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: normal; 
+  letter-spacing: 1px; 
+  width: 100%;
+  text-align: left;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.menu-desplegable a:hover {
+  color:  #1d4ed8;
+  background-color: transparent;
+}
+
+.btn-cerrar {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 32px;
+  cursor: pointer;
+
+}
+
+.logo-responsive img {
+  height: 100px;
+  margin-left: 70px;
+  width: auto;
+  display: block;
+  justify-content: center;
+}
+
+
+.btn-hamburguesa,
+.btn-contacto-celu {
+  width: 90px;
+  color: #000000;
+  background: transparent;
+  border: none;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+
+.barra-celu .material-symbols-outlined {
+  font-size: 36px ;
 }

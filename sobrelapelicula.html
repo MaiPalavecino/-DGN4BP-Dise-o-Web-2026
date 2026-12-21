@@ -12,12 +12,13 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./CSS/general.css">
-    <link rel="stylesheet" href="./CSS/responsive.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="./CSS/responsive.css"> 
 </head>
 
 <body class="fondo-pelicula">
    <header>
-        <nav class="flex-separado" >
+        <nav class="flex-separado comun" >
             <a href="./index.html"> <img src="./img/botón.png" width="50px" alt="Logo Coraline" class="imagen-botón">
             </a>
             <article>
@@ -29,6 +30,31 @@
                 <a href="./contacto.html">CONTACTO</a>
             </article>
         </nav>
+
+        <nav class="barra-celu telefono">
+         <button type="button" onclick="hamburguesa()" class="btn-hamburguesa">
+            <span class="material-symbols-outlined">menu</span>
+         </button>
+
+             <a href="./index.html" class="logo-responsive">
+            <img src="./img/logo responsive.png" alt="Coraline">
+             </a>
+
+            <a href="./contacto.html" class="btn-contacto-celu">
+              <span class="material-symbols-outlined">mail</span>
+            </a>
+         </nav>
+
+         <nav id="hamburguesa" class="menu-desplegable oculto">
+             <button type="button" onclick="cerrarhamburguesa()" class="btn-cerrar">&times;</button>
+            <a href="./index.html" onclick="cerrarhamburguesa()">HOME</a>
+            <a href="./sobrelapelicula.html" onclick="cerrarhamburguesa()">SOBRE LA PELÍCULA</a>
+            <a href="./reparto.html" onclick="cerrarhamburguesa()">REPARTO</a>
+            <a href="./produccion.html" onclick="cerrarhamburguesa()">PRODUCCIÓN</a>
+            <a href="./premios.html" onclick="cerrarhamburguesa()">PREMIOS</a>
+   
+         </nav>
+
     </header>
 
 <main>

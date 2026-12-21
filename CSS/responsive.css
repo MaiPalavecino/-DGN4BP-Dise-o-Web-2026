@@ -1,0 +1,54 @@
+
+/* Menor a 1000px: SOLO hamburguesa */
+
+@media (width < 1000px) {
+  .telefono {
+    display: flex;
+    align-items: center;
+  }
+
+  .comun {
+    display: none;
+  }
+
+  .ocultar-celu {
+    display: none;
+  }
+
+}
+
+  .barra-celu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+
+/* 1000px o más: SOLO menú normal */
+
+@media (width >= 1000px) {
+  .telefono,
+  .menu-desplegable {
+    display: none ;
+  }
+
+  .comun {
+    display: flex;
+  }
+}
+
+/* HOME portatil 1024px */
+
+@media (width <= 1024px) {
+  .titulo-principal {
+    font-size: 90px; 
+  }
+
+  .subtitulo {
+    font-size: 30px; 
+  }
+
+  .titulo-coraline {
+    left: 6%; 
+  }
+}
