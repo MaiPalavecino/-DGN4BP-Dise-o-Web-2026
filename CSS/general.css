@@ -965,6 +965,160 @@ li {
     margin: 0;
 }
 
+/* PRODUCCIÓN CARRUSEL */
+
+.galeria-produccion {
+  position: relative;
+  width: 100%;
+  margin: 40px 0;
+  background-color: #050a18;
+}
+
+/* Esconde los 4 radio buttons */
+.galeria-produccion input[type="radio"] {
+  display: none;
+}
+
+/* Contenedor de la imagen grande */
+.visor-grande {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+}
+
+/* Esconde todas las imágenes grandes por defecto */
+.slide-video {
+  display: none;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.slide-video img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Título y botón flotando sobre la imagen (fondo oscuro liso) */
+.overlay-video {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0 60px 90px 60px; /* Espacio abajo para las miniaturas */
+  background-color: rgba(0, 0, 0, 0.55); /* Negro semitransparente */
+}
+
+.overlay-video h2 {
+  color: #ffffff;
+  font-size: 40px;
+  margin-bottom: 20px;
+  max-width: 650px;
+}
+
+.btn-video {
+  background-color: #0d1b9e;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 32px;
+  border-radius: 30px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-video:hover {
+  background-color: #1c2fe0;
+  transform: scale(1.05);
+}
+
+/* Barra de miniaturas y contador flotando sobre la parte inferior de la foto */
+.barra-controles {
+  position: absolute;
+  bottom: 25px;
+  left: 60px;
+  right: 60px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  z-index: 10;
+}
+
+.miniaturas {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 0; /* Saca el margen por defecto de <figure> */
+}
+
+.mini {
+  width: 110px;
+  height: 62px;
+  cursor: pointer;
+  border: 3px solid transparent;
+  opacity: 0.6;
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.mini img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mini:hover {
+  opacity: 0.9;
+}
+
+/* Flechas y contador (1 / 4, 2 / 4, etc.) */
+.ctrl {
+  display: none;
+  align-items: center;
+  gap: 12px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.flecha-mini {
+  cursor: pointer;
+  user-select: none;
+  font-size: 18px;
+  color: #ffffff;
+}
+
+/* --- REGLAS :checked --- */
+
+/* 1. Muestra la imagen grande seleccionada */
+#vid1:checked ~ .visor-grande .s1,
+#vid2:checked ~ .visor-grande .s2,
+#vid3:checked ~ .visor-grande .s3,
+#vid4:checked ~ .visor-grande .s4 {
+  display: block;
+}
+
+/* 2. Pone el borde blanco en la miniatura activa */
+#vid1:checked ~ .barra-controles .m1,
+#vid2:checked ~ .barra-controles .m2,
+#vid3:checked ~ .barra-controles .m3,
+#vid4:checked ~ .barra-controles .m4 {
+  border-color: #ffffff;
+  opacity: 1;
+}
+
+/* 3. Muestra el par de flechas y contador correspondiente */
+#vid1:checked ~ .barra-controles .c1,
+#vid2:checked ~ .barra-controles .c2,
+#vid3:checked ~ .barra-controles .c3,
+#vid4:checked ~ .barra-controles .c4 {
+  display: flex;
+}
 
 
 
