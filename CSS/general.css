@@ -136,6 +136,7 @@ body{
     border-radius: 20px;
     font-weight: bold;
     font-size: 18px;
+    font-family: "Special Elite", system-ui;
 }
 
 .boton-trailer:hover {
@@ -1033,9 +1034,11 @@ li {
   background-color: #0d1b9e;
   color: #ffffff;
   text-decoration: none;
-  padding: 12px 32px;
+  padding: 14px 36px;
   border-radius: 30px;
   font-weight: bold;
+  font-size: 16px;
+  font-family: "Special Elite", system-ui;
   letter-spacing: 1px;
   transition: transform 0.2s, background-color 0.2s;
 }
