@@ -214,9 +214,13 @@ body{
   color: #ffffff;
 }
 
+.carrusel {
+  position: relative;
+}
 
 .carrusel input[type="radio"] {
   display: none;
+  position: relative;
 }
 
 .carrusel-wrapper {
@@ -224,14 +228,18 @@ body{
   position: relative;
   background-color: rgb(10, 10, 128);
   border-radius: 20px;
-  padding: 35px 60px;
+  padding: 35px 60px 55px 60px; 
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
   box-sizing: border-box;
+  
 }
 
 .carrusel-ventana {
   width: 100%;
   overflow: hidden;
+  position: relative;
+  padding-bottom: 50px;
+
 }
 
 .carrusel-pista {
@@ -314,10 +322,15 @@ body{
 }
 
 .carrusel-puntitos {
+  position: absolute;
+  bottom: 50px;
+  left: 50%;
+  transform: translateX(-50%);
   display: flex;
   justify-content: center;
   gap: 12px;
-  margin-top: 20px;
+  z-index: 999; 
+  
 }
 
 .puntito {
@@ -327,6 +340,8 @@ body{
   background-color: #555555;
   cursor: pointer;
   transition: background-color 0.3s ease, transform 0.2s ease;
+  
+  
 }
 
 #slide1:checked ~ .carrusel-puntitos .p1,
@@ -973,7 +988,7 @@ li {
 
 /* PRODUCCIÓN CARRUSEL */
 
-/* ANIMACIÓN TIPOGRAFIA */
+/* ANIMACIÓN TIPOGRAFIA Y DE IMG */
 
 @-webkit-keyframes tracking-in-contract {
   0% {
@@ -1059,6 +1074,59 @@ li {
 #vid4:checked ~ .visor-grande .s4 img {
   animation: slide-in-blurred-right 0.5s ease-out both;
 }
+
+
+@-webkit-keyframes slide-in-fwd-center {
+  0% {
+    -webkit-transform: translateZ(-1400px);
+            transform: translateZ(-1400px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: translateZ(0);
+            transform: translateZ(0);
+    opacity: 1;
+  }
+}
+@keyframes slide-in-fwd-center {
+  0% {
+    -webkit-transform: translateZ(-1400px);
+            transform: translateZ(-1400px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: translateZ(0);
+            transform: translateZ(0);
+    opacity: 1;
+  }
+}
+
+
+
+.barra-controles .miniaturas {
+  perspective: 800px;
+}
+
+
+@keyframes scale-in-center {
+  0% {
+    transform: scale(0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+#vid1:checked ~ .barra-controles .m1,
+#vid2:checked ~ .barra-controles .m2,
+#vid3:checked ~ .barra-controles .m3,
+#vid4:checked ~ .barra-controles .m4 {
+  animation: scale-in-center 0.4s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+
 
 .galeria-produccion {
   position: relative;
