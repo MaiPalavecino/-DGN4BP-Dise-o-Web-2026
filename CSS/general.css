@@ -1005,7 +1005,8 @@ li {
 .slide-video img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: cover; 
+  object-position: top;
 }
 
 /* Título y botón flotando sobre la imagen (fondo oscuro liso) */
