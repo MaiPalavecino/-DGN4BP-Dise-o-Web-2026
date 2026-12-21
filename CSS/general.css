@@ -815,7 +815,7 @@ h2{
 }
 
 p,ul,li{
-    font-family: "Special Elite", system-ui;
+  font-family: "Special Elite", system-ui;
   font-weight: 400;
   font-style: normal;
 }
@@ -1041,7 +1041,7 @@ li {
 }
 
 .btn-video:hover {
-  background-color: #1c2fe0;
+  background-color: #1f53c5;
   transform: scale(1.05);
 }
 
@@ -1093,6 +1093,7 @@ li {
   align-items: center;
   gap: 12px;
   color: #ffffff;
+  font-family: "Special Elite", system-ui;
   font-size: 16px;
   font-weight: bold;
 }
